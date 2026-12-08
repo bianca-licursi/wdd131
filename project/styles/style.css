@@ -1,0 +1,585 @@
+/* =========================
+   GENERAL STYLES
+========================= */
+
+:root {
+    --cream: #F7E9DF;
+    --peach: #EAD0BE;
+    --soft-peach: #D8B9A5;
+    --brown: #8A6B55;
+    --dark-brown: #49352B;
+    --white: #FFFCF9;
+    --text: #514238;
+    --font-heading: "Playfair Display", Georgia, serif;
+    --font-body: "DM Sans", Arial, sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: var(--font-body);
+    background-color: var(--white);
+    color: var(--text);
+    line-height: 1.7;
+}
+
+img {
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+button {
+    font: inherit;
+}
+
+h1,
+h2,
+h3 {
+    font-family: var(--font-heading);
+    color: var(--dark-brown);
+    line-height: 1.2;
+}
+
+p {
+    margin-bottom: 12px;
+}
+
+/* =========================
+   HEADER AND NAVIGATION
+========================= */
+
+.site-header {
+    background-color: var(--white);
+    padding: 18px 6%;
+    border-bottom: 1px solid var(--peach);
+}
+
+.header-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: var(--dark-brown);
+    font-family: var(--font-heading);
+    font-size: 1.4rem;
+    font-weight: 700;
+}
+
+.logo-icon {
+    font-size: 1.7rem;
+}
+
+.main-nav {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.main-nav a {
+    color: var(--text);
+    font-size: 0.9rem;
+    transition: color 0.3s ease;
+}
+
+.main-nav a:hover,
+.main-nav a.active {
+    color: var(--brown);
+    font-weight: 700;
+}
+
+.menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    color: var(--dark-brown);
+    font-size: 1.7rem;
+    cursor: pointer;
+}
+
+/* =========================
+   HERO SECTION - HOME
+========================= */
+
+.hero {
+    background-color: var(--cream);
+    padding: 65px 8%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 50px;
+}
+
+.hero-content {
+    max-width: 540px;
+    margin-left: auto;
+}
+
+.eyebrow {
+    color: var(--brown);
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.hero h1 {
+    font-size: clamp(2.8rem, 5vw, 4.5rem);
+    margin-bottom: 22px;
+}
+
+.hero-description {
+    max-width: 450px;
+    font-size: 1rem;
+    margin-bottom: 30px;
+}
+
+.hero-image img {
+    height: 430px;
+    border-radius: 180px 180px 12px 12px;
+    object-fit: cover;
+}
+
+.primary-button {
+    display: inline-block;
+    background-color: var(--dark-brown);
+    color: var(--white);
+    padding: 13px 27px;
+    border-radius: 3px;
+    font-size: 0.9rem;
+    transition: background-color 0.3s ease;
+}
+
+.primary-button:hover {
+    background-color: var(--brown);
+}
+
+/* =========================
+   FEATURES
+========================= */
+
+.features {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 55px 6%;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 35px;
+    text-align: center;
+}
+
+.feature {
+    padding: 20px;
+}
+
+.feature-icon {
+    display: block;
+    color: var(--brown);
+    font-size: 2rem;
+    margin-bottom: 12px;
+}
+
+.feature h2,
+.feature h3 {
+    font-size: 1.3rem;
+    margin-bottom: 10px;
+}
+
+.feature p {
+    font-size: 0.9rem;
+}
+
+/* =========================
+   SECTION HEADINGS
+========================= */
+
+.section-heading {
+    max-width: 650px;
+    margin: 0 auto 40px;
+    text-align: center;
+}
+
+.section-heading h2 {
+    font-size: 2.5rem;
+    margin-bottom: 15px;
+}
+
+.section-heading p {
+    font-size: 0.95rem;
+}
+
+/* =========================
+   EXPLORE CARDS
+========================= */
+
+.explore-section {
+    background-color: var(--cream);
+    padding: 75px 7%;
+}
+
+.explore-grid,
+.varieties-grid {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.explore-card {
+    background-color: var(--white);
+    overflow: hidden;
+    border-radius: 5px;
+    transition: transform 0.3s ease;
+}
+
+.explore-card:hover {
+    transform: translateY(-5px);
+}
+
+.explore-card img {
+    height: 230px;
+}
+
+.card-content {
+    padding: 25px;
+}
+
+.card-category {
+    color: var(--brown);
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+.card-content h3 {
+    font-size: 1.5rem;
+    margin-bottom: 12px;
+}
+
+.card-content p {
+    font-size: 0.9rem;
+}
+
+.text-link {
+    display: inline-block;
+    color: var(--brown);
+    font-weight: 700;
+    margin-top: 10px;
+}
+
+.text-link:hover {
+    color: var(--dark-brown);
+}
+
+/* =========================
+   PAGE HERO - DISCOVER
+========================= */
+
+.page-hero {
+    background-color: var(--cream);
+    text-align: center;
+    padding: 75px 8%;
+}
+
+.page-hero h1 {
+    font-size: clamp(2.5rem, 5vw, 3.8rem);
+    margin-bottom: 18px;
+}
+
+.page-hero > p:last-child {
+    max-width: 650px;
+    margin: 0 auto;
+}
+
+/* =========================
+   DISCOVER INTRO
+========================= */
+
+.discover-intro {
+    max-width: 1150px;
+    margin: 0 auto;
+    padding: 75px 6%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 55px;
+}
+
+.discover-image img {
+    height: 390px;
+    border-radius: 5px;
+}
+
+.discover-text h2 {
+    font-size: 2.4rem;
+    margin-bottom: 20px;
+}
+
+.discover-text p {
+    font-size: 0.95rem;
+}
+
+/* =========================
+   HISTORY SECTION
+========================= */
+
+.history-section {
+    background-color: var(--cream);
+    padding: 75px 7%;
+}
+
+.history-content {
+    max-width: 1050px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 50px;
+}
+
+.history-text h3 {
+    font-size: 1.5rem;
+    margin: 20px 0 10px;
+}
+
+.history-content img {
+    height: 350px;
+    border-radius: 5px;
+}
+
+/* =========================
+   CHARACTERISTICS
+========================= */
+
+.characteristics-section {
+    padding: 75px 7%;
+}
+
+.characteristics-grid {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.characteristics-grid .feature {
+    background-color: var(--cream);
+    border-radius: 5px;
+}
+
+/* =========================
+   VARIETIES
+========================= */
+
+.varieties-section {
+    background-color: var(--cream);
+    padding: 75px 7%;
+}
+
+.varieties-grid .explore-card img {
+    height: 250px;
+}
+
+/* =========================
+   CLOSING SECTION
+========================= */
+
+.closing-section {
+    padding: 75px 7%;
+    text-align: center;
+    background-color: var(--peach);
+}
+
+.closing-section h2 {
+    font-size: 2.5rem;
+    margin-bottom: 15px;
+}
+
+.closing-section p {
+    margin-bottom: 25px;
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+.site-footer {
+    background-color: var(--dark-brown);
+    color: var(--cream);
+    text-align: center;
+    padding: 45px 6%;
+}
+
+.footer-logo {
+    display: inline-block;
+    font-family: var(--font-heading);
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.footer-nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin: 25px 0;
+}
+
+.footer-nav a {
+    font-size: 0.85rem;
+}
+
+.footer-nav a:hover {
+    color: var(--peach);
+}
+
+.copyright {
+    font-size: 0.8rem;
+    margin-bottom: 0;
+    color: var(--peach);
+}
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+
+@media screen and (max-width: 850px) {
+    .hero {
+        gap: 30px;
+        padding: 50px 6%;
+    }
+
+    .hero-image img {
+        height: 350px;
+    }
+
+    .explore-grid,
+    .varieties-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .characteristics-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media screen and (max-width: 600px) {
+    .site-header {
+        padding: 15px 5%;
+    }
+
+    .header-container {
+        flex-wrap: wrap;
+    }
+
+    .logo {
+        font-size: 1.15rem;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .main-nav {
+        display: none;
+        width: 100%;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+        padding: 15px 0;
+    }
+
+    .main-nav.open {
+        display: flex;
+    }
+
+    .hero,
+    .discover-intro,
+    .history-content {
+        grid-template-columns: 1fr;
+    }
+
+    .hero {
+        padding: 45px 7%;
+    }
+
+    .hero-content {
+        margin: 0;
+    }
+
+    .hero h1 {
+        font-size: 2.8rem;
+    }
+
+    .hero-image img {
+        height: 300px;
+        border-radius: 120px 120px 8px 8px;
+    }
+
+    .features {
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+
+    .explore-section,
+    .history-section,
+    .characteristics-section,
+    .varieties-section {
+        padding: 55px 6%;
+    }
+
+    .section-heading h2,
+    .discover-text h2,
+    .closing-section h2 {
+        font-size: 2rem;
+    }
+
+    .explore-grid,
+    .varieties-grid,
+    .characteristics-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .discover-intro {
+        padding: 55px 7%;
+        gap: 30px;
+    }
+
+    .discover-image img,
+    .history-content img {
+        height: 280px;
+    }
+
+    .history-content {
+        gap: 25px;
+    }
+
+    .footer-nav {
+        gap: 15px;
+    }
+}
