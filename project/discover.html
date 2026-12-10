@@ -1,149 +1,249 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Discover the dachshund: its sizes, coat types, personality and history.">
-  <title>Discover the Dachshund | Dachshund Guide</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Playfair+Display:wght@500;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles/discover.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Discover the dachshund: its sizes, coat types, personality and history.">
+
+    <title>Discover the Dachshund | Dachshund Guide</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Playfair+Display:wght@500;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles/discover.css">
 </head>
+
 <body>
-  <header>
-    <p class="site-name">Dachshund Guide</p>
-    <nav aria-label="Main navigation">
-      <ul>
-        <li><a href="index.html">Home</a></li>
-        <li><a href="care.html">Care Guide</a></li>
-        <li><a href="discover.html" aria-current="page">Discover</a></li>
-        <li><a href="references.html">References</a></li>
-      </ul>
-    </nav>
-  </header>
 
-  <div class="visit-message" id="visit-message" role="status"></div>
+    <header>
+        <p class="site-name">Dachshund Guide</p>
 
-  <main>
-    <div class="intro">
-      <h1>Discover the dachshund</h1>
-      <p>Long body, short legs and a big personality. Learn about the three sizes, the three coats, how dachshunds behave and where the breed comes from.</p>
-    </div>
+        <nav aria-label="Main navigation">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="care.html">Care Guide</a></li>
+                <li><a href="discover.html" aria-current="page">Discover</a></li>
+                <li><a href="references.html">References</a></li>
+            </ul>
+        </nav>
+    </header>
 
-    <section aria-labelledby="sizes-title">
-      <h2 id="sizes-title">Sizes</h2>
-      <p class="lead">Dachshunds come in three sizes. Weight and chest measurements decide which one a dog belongs to.</p>
-      <div class="card-grid">
-        <article class="card">
-          <!-- <img src="images/standard.webp" alt="Standard dachshund standing on grass" width="400" height="300" loading="lazy"> -->
-          <h3>Standard</h3>
-          <p class="detail">16–32 lb (7–14 kg)</p>
-          <p>The original hunting size. Sturdy, with the most stamina for long walks.</p>
-        </article>
-        <article class="card">
-          <!-- <img src="images/miniature.webp" alt="Miniature dachshund sitting on a cushion" width="400" height="300" loading="lazy"> -->
-          <h3>Miniature</h3>
-          <p class="detail">Up to 11 lb (5 kg)</p>
-          <p>The most common size in homes and apartments. Same shape, smaller frame.</p>
-        </article>
-        <article class="card">
-          <!-- <img src="images/kaninchen.webp" alt="Kaninchen dachshund lying down" width="400" height="300" loading="lazy"> -->
-          <h3>Kaninchen</h3>
-          <p class="detail">About 8 lb (3.5 kg) or less</p>
-          <p>The smallest size, recognized by some European kennel clubs. Its name means "rabbit" in German.</p>
-        </article>
-      </div>
-    </section>
+    <div class="visit-message" id="visit-message" role="status"></div>
 
-    <section aria-labelledby="coats-title">
-      <h2 id="coats-title">Coat types</h2>
-      <p class="lead">Each coat needs a different amount of grooming, so it is worth choosing one that fits your routine.</p>
-      <div class="card-grid">
-        <article class="card">
-          <!-- <img src="images/smooth.webp" alt="Smooth-coated dachshund with a short shiny coat" width="400" height="300" loading="lazy"> -->
-          <h3>Smooth</h3>
-          <p class="detail">Short and shiny</p>
-          <p>Needs only a quick weekly brushing. Feels the cold more than the other coats.</p>
-        </article>
-        <article class="card">
-          <!-- <img src="images/wirehaired.webp" alt="Wirehaired dachshund with a rough coat and beard" width="400" height="300" loading="lazy"> -->
-          <h3>Wirehaired</h3>
-          <p class="detail">Rough, with a beard and eyebrows</p>
-          <p>Has a dense, weather-resistant coat that benefits from regular brushing and occasional hand-stripping.</p>
-        </article>
-        <article class="card">
-          <!-- <img src="images/longhaired.webp" alt="Longhaired dachshund with silky feathered ears" width="400" height="300" loading="lazy"> -->
-          <h3>Longhaired</h3>
-          <p class="detail">Silky, with feathering</p>
-          <p>Needs brushing several times a week to prevent tangles, especially behind the ears and on the tail.</p>
-        </article>
-      </div>
-    </section>
+    <main>
 
-    <section aria-labelledby="personality-title">
-      <h2 id="personality-title">Personality</h2>
-      <p class="lead">Dachshunds are loyal, curious and brave, often braver than their size suggests. They bond closely with their family and like to be part of everything you do.</p>
-      <div class="card-grid">
-        <article class="card">
-          <h3>Bold and curious</h3>
-          <p>They were bred to follow scents underground, so they love to sniff, dig and explore.</p>
-        </article>
-        <article class="card">
-          <h3>Loyal and alert</h3>
-          <p>They form strong bonds and will bark to announce visitors, which makes them good watchdogs.</p>
-        </article>
-        <article class="card">
-          <h3>Stubborn but smart</h3>
-          <p>They think for themselves. Short, positive training sessions with treats work best.</p>
-        </article>
-      </div>
-    </section>
+        <div class="intro">
+            <h1>Discover the dachshund</h1>
+            <p>
+                Long body, short legs and a big personality.
+                Learn about the three sizes, the three coats,
+                how dachshunds behave and where the breed comes from.
+            </p>
+        </div>
 
-    <section aria-labelledby="history-title">
-      <h2 id="history-title">History</h2>
-      <p class="lead">The dachshund began as a working dog in Germany. Its long, low body was designed for a specific job.</p>
-      <ul class="timeline">
-        <li><strong>1500s–1600s:</strong> German hunters breed short-legged dogs to track badgers into their burrows. "Dachshund" means "badger dog".</li>
-        <li><strong>1700s–1800s:</strong> Smooth, wirehaired and longhaired varieties develop, and smaller dogs are bred to hunt rabbits.</li>
-        <li><strong>1885:</strong> The American Kennel Club recognizes the breed.</li>
-        <li><strong>Today:</strong> The dachshund is a popular family companion around the world.</li>
-      </ul>
-    </section>
-  </main>
+        <section aria-labelledby="sizes-title">
+            <h2 id="sizes-title">Sizes</h2>
 
-  <footer>
-    <p>&copy; <span id="current-year"></span> Dachshund Guide &middot; <a href="references.html">See our references</a></p>
-  </footer>
+            <p class="lead">
+                Dachshunds come in three sizes. Weight and chest
+                measurements decide which one a dog belongs to.
+            </p>
 
-  <script>
-    // Footer year
-    document.getElementById("current-year").textContent = new Date().getFullYear();
+            <div class="card-grid">
 
-    // Last visit message (localStorage)
-    const message = document.getElementById("visit-message");
-    const KEY = "discover-last-visit";
+                <article class="card">
+                    <h3>Standard</h3>
+                    <p class="detail">16–32 lb (7–14 kg)</p>
+                    <p>
+                        The original hunting size. Sturdy, with
+                        the most stamina for long walks.
+                    </p>
+                </article>
 
-    try {
-      const lastVisit = localStorage.getItem(KEY);
-      const now = Date.now();
+                <article class="card">
+                    <h3>Miniature</h3>
+                    <p class="detail">Up to 11 lb (5 kg)</p>
+                    <p>
+                        The most common size in homes and apartments.
+                        Same shape, smaller frame.
+                    </p>
+                </article>
 
-      if (!lastVisit) {
-        message.textContent = "Welcome! Let us know if you have any questions about dachshunds.";
-      } else {
-        const days = Math.floor((now - Number(lastVisit)) / (1000 * 60 * 60 * 24));
-        if (days < 1) {
-          message.textContent = "Back so soon! Awesome!";
-        } else if (days === 1) {
-          message.textContent = "You last visited 1 day ago.";
-        } else {
-          message.textContent = `You last visited ${days} days ago.`;
+                <article class="card">
+                    <h3>Kaninchen</h3>
+                    <p class="detail">About 8 lb (3.5 kg) or less</p>
+                    <p>
+                        The smallest size, recognized by some European
+                        kennel clubs. Its name means "rabbit" in German.
+                    </p>
+                </article>
+
+            </div>
+        </section>
+
+        <section aria-labelledby="coats-title">
+            <h2 id="coats-title">Coat types</h2>
+
+            <p class="lead">
+                Each coat needs a different amount of grooming,
+                so it is worth choosing one that fits your routine.
+            </p>
+
+            <div class="card-grid">
+
+                <article class="card">
+                    <h3>Smooth</h3>
+                    <p class="detail">Short and shiny</p>
+                    <p>
+                        Needs only a quick weekly brushing.
+                        Feels the cold more than the other coats.
+                    </p>
+                </article>
+
+                <article class="card">
+                    <h3>Wirehaired</h3>
+                    <p class="detail">Rough, with a beard and eyebrows</p>
+                    <p>
+                        Has a dense, weather-resistant coat that benefits
+                        from regular brushing and occasional hand-stripping.
+                    </p>
+                </article>
+
+                <article class="card">
+                    <h3>Longhaired</h3>
+                    <p class="detail">Silky, with feathering</p>
+                    <p>
+                        Needs brushing several times a week to prevent
+                        tangles, especially behind the ears and on the tail.
+                    </p>
+                </article>
+
+            </div>
+        </section>
+
+        <section aria-labelledby="personality-title">
+            <h2 id="personality-title">Personality</h2>
+
+            <p class="lead">
+                Dachshunds are loyal, curious and brave, often braver
+                than their size suggests. They bond closely with their
+                family and like to be part of everything you do.
+            </p>
+
+            <div class="card-grid">
+
+                <article class="card">
+                    <h3>Bold and curious</h3>
+                    <p>
+                        They were bred to follow scents underground,
+                        so they love to sniff, dig and explore.
+                    </p>
+                </article>
+
+                <article class="card">
+                    <h3>Loyal and alert</h3>
+                    <p>
+                        They form strong bonds and will bark to announce
+                        visitors, which makes them good watchdogs.
+                    </p>
+                </article>
+
+                <article class="card">
+                    <h3>Stubborn but smart</h3>
+                    <p>
+                        They think for themselves. Short, positive
+                        training sessions with treats work best.
+                    </p>
+                </article>
+
+            </div>
+        </section>
+
+        <section aria-labelledby="history-title">
+            <h2 id="history-title">History</h2>
+
+            <p class="lead">
+                The dachshund began as a working dog in Germany.
+                Its long, low body was designed for a specific job.
+            </p>
+
+            <ul class="timeline">
+                <li>
+                    <strong>1500s–1600s:</strong>
+                    German hunters breed short-legged dogs to track
+                    badgers into their burrows. "Dachshund" means
+                    "badger dog".
+                </li>
+
+                <li>
+                    <strong>1700s–1800s:</strong>
+                    Smooth, wirehaired and longhaired varieties develop,
+                    and smaller dogs are bred to hunt rabbits.
+                </li>
+
+                <li>
+                    <strong>1885:</strong>
+                    The American Kennel Club recognizes the breed.
+                </li>
+
+                <li>
+                    <strong>Today:</strong>
+                    The dachshund is a popular family companion
+                    around the world.
+                </li>
+            </ul>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>
+            &copy;
+            <span id="current-year"></span>
+            Dachshund Guide &middot;
+            <a href="references.html">See our references</a>
+        </p>
+    </footer>
+
+    <script>
+        // Footer year
+        document.getElementById("current-year").textContent =
+            new Date().getFullYear();
+
+        // Last visit message using localStorage
+        const message = document.getElementById("visit-message");
+        const KEY = "discover-last-visit";
+
+        try {
+            const lastVisit = localStorage.getItem(KEY);
+            const now = Date.now();
+
+            if (!lastVisit) {
+                message.textContent =
+                    "Welcome! Let us know if you have any questions about dachshunds.";
+            } else {
+                const days = Math.floor(
+                    (now - Number(lastVisit)) / (1000 * 60 * 60 * 24)
+                );
+
+                if (days < 1) {
+                    message.textContent = "Back so soon! Awesome!";
+                } else if (days === 1) {
+                    message.textContent = "You last visited 1 day ago.";
+                } else {
+                    message.textContent =
+                        `You last visited ${days} days ago.`;
+                }
+            }
+
+            localStorage.setItem(KEY, String(now));
+
+        } catch (error) {
+            message.hidden = true;
         }
-      }
-      localStorage.setItem(KEY, String(now));
-    } catch (error) {
-      message.hidden = true;
-    }
-  </script>
+    </script>
+
 </body>
 </html>

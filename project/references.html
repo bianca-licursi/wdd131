@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Sources and references used for the Dachshund Guide website.">
+  <meta name="author" content="Bianca Licursi">
+  <title>References | Dachshund Guide</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;500;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles/references.css">
+</head>
+
+<body>
+
+  <header>
+    <div class="site-name">Dachshund Guide</div>
+
+    <nav aria-label="Main navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="care.html">Care Guide</a></li>
+        <li><a href="discover.html">Discover</a></li>
+        <li><a href="references.html" aria-current="page">References</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <section class="intro">
+      <p class="eyebrow">Sources & Credits</p>
+      <h1>References</h1>
+      <p>
+        The following resources were used to research and create this website.
+        They provide reliable information about dachshund history, characteristics,
+        health, and care.
+      </p>
+    </section>
+
+    <section class="references-section">
+      <h2>Information Sources</h2>
+
+      <div class="reference-list">
+
+        <article class="reference-card">
+          <h3>American Kennel Club</h3>
+          <p>
+            Information about dachshund breed characteristics, sizes,
+            coat types, and temperament.
+          </p>
+          <a href="https://www.akc.org/dog-breeds/dachshund/"
+             target="_blank"
+             rel="noopener noreferrer">
+            Visit American Kennel Club
+          </a>
+        </article>
+
+        <article class="reference-card">
+          <h3>VCA Animal Hospitals</h3>
+          <p>
+            Veterinary information about dog health, nutrition,
+            grooming, and general care.
+          </p>
+          <a href="https://vcahospitals.com/"
+             target="_blank"
+             rel="noopener noreferrer">
+            Visit VCA Animal Hospitals
+          </a>
+        </article>
+
+        <article class="reference-card">
+          <h3>The Kennel Club</h3>
+          <p>
+            Information about dachshund breed history,
+            appearance, and characteristics.
+          </p>
+          <a href="https://www.thekennelclub.org.uk/"
+             target="_blank"
+             rel="noopener noreferrer">
+            Visit The Kennel Club
+          </a>
+        </article>
+
+      </div>
+    </section>
+
+    <section class="photo-section">
+      <p class="eyebrow">A Personal Inspiration</p>
+      <h2>Meet Vela</h2>
+
+      <div class="vela-content">
+        <img
+          src="images/vela.jpg"
+          alt="Vela, a brown dachshund"
+          loading="lazy"
+        >
+
+        <div class="vela-text">
+          <p>
+            Meet Vela! She is a special part of the inspiration behind
+            this website. Creating this guide was a lovely opportunity
+            to learn more about a breed that makes dogs like her so unique.
+          </p>
+          <p>
+            This project is dedicated to celebrating dachshunds
+            and helping their owners understand how to care for them.
+          </p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>&copy; <span id="current-year"></span> Dachshund Guide | Bianca Licursi</p>
+  </footer>
+
+  <script>
+    document.querySelector("#current-year").textContent =
+      new Date().getFullYear();
+  </script>
+
+</body>
+</html>
