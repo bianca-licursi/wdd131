@@ -1,0 +1,26 @@
+reference-list {
+  list-style: none;
+  margin: 1.5rem 0 0;
+  padding: 0;
+  display: grid;
+  gap: 1rem;
+}
+
+.reference-list li {
+  background-color: #fff;
+  border: 1px solid var(--sand);
+  border-left: 5px solid var(--mocha);
+  border-radius: 6px;
+  padding: 1rem 1.25rem;
+}
+
+.reference-list .source-name {
+  font-family: var(--font-heading);
+  color: var(--brown);
+  font-size: 1.15rem;
+  margin: 0 0 0.25rem;
+}
+
+.reference-list p { margin: 0.25rem 0; }
+.reference-list a { overflow-wrap: anywhere; }
+.reference-list .used-for { color: var(--mocha); }
