@@ -1,230 +1,285 @@
-.page-hero {
-    background-color: #F7E9DF;
-    text-align: center;
-    padding: 75px 8%;
+
+:root {
+    --cream: #F7E9DF;
+    --peach: #EAD0BE;
+    --soft-peach: #D8B9A5;
+    --brown: #8A6B55;
+    --dark-brown: #49352B;
+    --white: #FFFCF9;
+    --text: #514238;
+
+    --font-heading: "Playfair Display", Georgia, serif;
+    --font-body: "Lato", Arial, sans-serif;
 }
 
-.page-hero h1 {
-    font-family: "Playfair Display", Georgia, serif;
-    color: #49352B;
-    font-size: clamp(2.5rem, 5vw, 3.8rem);
-    margin-bottom: 18px;
+/* GENERAL */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
 
-.page-hero p {
-    color: #514238;
-    max-width: 650px;
-    margin: 0 auto;
-}
-
-/* INTRODUCTION */
-
-.discover-intro {
-    max-width: 1150px;
-    margin: 0 auto;
-    padding: 75px 6%;
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    align-items: center;
-    gap: 55px;
-}
-
-.discover-image img {
-    width: 100%;
-    height: 390px;
-    object-fit: cover;
-    border-radius: 5px;
-}
-
-.discover-text h2 {
-    font-family: "Playfair Display", Georgia, serif;
-    color: #49352B;
-    font-size: 2.4rem;
-    margin-bottom: 20px;
-}
-
-.discover-text p {
-    color: #514238;
-    font-size: 0.95rem;
+body {
+    font-family: var(--font-body);
+    background-color: var(--white);
+    color: var(--text);
     line-height: 1.7;
+}
+
+h1, h2, h3 {
+    font-family: var(--font-heading);
+    color: var(--dark-brown);
+    line-height: 1.2;
+}
+
+p {
     margin-bottom: 15px;
 }
 
-/* HISTORY */
+/* HEADER */
 
-.history-section {
-    background-color: #F7E9DF;
-    padding: 75px 7%;
-}
-
-.history-content {
-    max-width: 1050px;
-    margin: 0 auto;
-    display: grid;
-    grid-template-columns: 1fr 1fr;
+header {
+    background-color: var(--cream);
+    padding: 25px 7%;
+    display: flex;
+    justify-content: space-between;
     align-items: center;
-    gap: 50px;
+    flex-wrap: wrap;
+    gap: 20px;
+    border-bottom: 1px solid var(--peach);
 }
 
-.history-text h3 {
-    font-family: "Playfair Display", Georgia, serif;
-    color: #49352B;
-    font-size: 1.5rem;
-    margin: 20px 0 10px;
+.site-name {
+    font-family: var(--font-heading);
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: var(--dark-brown);
+    margin: 0;
 }
 
-.history-text p {
-    line-height: 1.7;
-    color: #514238;
+nav ul {
+    display: flex;
+    gap: 28px;
+    list-style: none;
+    flex-wrap: wrap;
 }
 
-.history-content img {
-    width: 100%;
-    height: 350px;
-    object-fit: cover;
-    border-radius: 5px;
+nav a {
+    text-decoration: none;
+    color: var(--dark-brown);
+    font-weight: 700;
+    transition: color 0.3s ease;
 }
 
-/* CHARACTERISTICS */
-
-.characteristics-section {
-    padding: 75px 7%;
+nav a:hover,
+nav a[aria-current="page"] {
+    color: var(--brown);
+    text-decoration: underline;
+    text-underline-offset: 6px;
 }
 
-.characteristics-grid {
+/* VISIT MESSAGE */
+
+.visit-message {
+    background-color: var(--peach);
+    color: var(--dark-brown);
+    text-align: center;
+    padding: 12px 20px;
+    font-size: 0.95rem;
+    font-weight: 700;
+}
+
+.visit-message:empty {
+    display: none;
+}
+
+/* MAIN */
+
+main {
+    width: 90%;
     max-width: 1100px;
     margin: 0 auto;
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    gap: 20px;
 }
 
-.characteristics-grid .feature {
-    background-color: #F7E9DF;
-    padding: 25px 18px;
+/* INTRO */
+
+.intro {
     text-align: center;
-    border-radius: 5px;
-}
-
-.feature-icon {
-    display: block;
-    color: #8A6B55;
-    font-size: 2rem;
-    margin-bottom: 12px;
-}
-
-.feature h3 {
-    font-family: "Playfair Display", Georgia, serif;
-    color: #49352B;
-    font-size: 1.3rem;
-    margin-bottom: 10px;
-}
-
-/* COAT VARIETIES */
-
-.varieties-section {
-    background-color: #F7E9DF;
-    padding: 75px 7%;
-}
-
-.varieties-grid {
-    max-width: 1200px;
+    max-width: 800px;
     margin: 0 auto;
+    padding: 85px 15px 65px;
+}
+
+.intro h1 {
+    font-size: clamp(2.8rem, 6vw, 4.5rem);
+    margin-bottom: 25px;
+}
+
+.intro p {
+    font-size: 1.15rem;
+}
+
+/* SECTIONS */
+
+section {
+    margin-bottom: 75px;
+}
+
+section h2 {
+    font-size: 2.5rem;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.lead {
+    max-width: 750px;
+    text-align: center;
+    margin: 0 auto 35px;
+    font-size: 1.08rem;
+    color: var(--brown);
+}
+
+/* CARDS */
+
+.card-grid {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 25px;
 }
 
-.varieties-grid .explore-card {
-    background-color: #FFFCF9;
-    overflow: hidden;
-    border-radius: 5px;
+.card {
+    background-color: var(--cream);
+    padding: 30px 25px;
+    border-radius: 16px;
+    border: 1px solid var(--peach);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
-.varieties-grid .explore-card img {
-    width: 100%;
-    height: 250px;
-    object-fit: cover;
+.card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 25px rgba(73, 53, 43, 0.10);
 }
 
-.varieties-grid .card-content {
-    padding: 25px;
-}
-
-.varieties-grid h3 {
-    color: #49352B;
-    font-family: "Playfair Display", Georgia, serif;
+.card h3 {
     font-size: 1.5rem;
-    margin-bottom: 12px;
-}
-
-/* CLOSING */
-
-.closing-section {
-    padding: 75px 7%;
-    text-align: center;
-    background-color: #EAD0BE;
-}
-
-.closing-section h2 {
-    font-family: "Playfair Display", Georgia, serif;
-    color: #49352B;
-    font-size: 2.5rem;
     margin-bottom: 15px;
 }
 
-.closing-section p {
-    margin-bottom: 25px;
+.card p:last-child {
+    margin-bottom: 0;
 }
 
-/* RESPONSIVE DESIGN */
+.detail {
+    color: var(--brown);
+    font-weight: 700;
+    font-size: 0.95rem;
+    padding-bottom: 12px;
+    margin-bottom: 15px;
+    border-bottom: 1px solid var(--soft-peach);
+}
 
-@media screen and (max-width: 850px) {
-    .characteristics-grid {
-        grid-template-columns: repeat(2, 1fr);
+/* HISTORY TIMELINE */
+
+.timeline {
+    list-style: none;
+    max-width: 850px;
+    margin: 35px auto 0;
+    padding-left: 30px;
+    border-left: 3px solid var(--soft-peach);
+}
+
+.timeline li {
+    position: relative;
+    background-color: var(--cream);
+    padding: 22px 25px;
+    margin-bottom: 20px;
+    border-radius: 0 14px 14px 0;
+}
+
+.timeline li::before {
+    content: "";
+    position: absolute;
+    left: -39px;
+    top: 28px;
+    width: 15px;
+    height: 15px;
+    background-color: var(--brown);
+    border: 3px solid var(--white);
+    border-radius: 50%;
+}
+
+.timeline strong {
+    color: var(--dark-brown);
+}
+
+/* FOOTER */
+
+footer {
+    background-color: var(--dark-brown);
+    color: var(--white);
+    text-align: center;
+    padding: 25px 15px;
+}
+
+footer p {
+    margin: 0;
+}
+
+footer a {
+    color: var(--peach);
+    text-decoration: underline;
+    font-weight: 700;
+}
+
+footer a:hover {
+    color: var(--white);
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 800px) {
+    header {
+        flex-direction: column;
+        text-align: center;
     }
 
-    .varieties-grid {
+    nav ul {
+        justify-content: center;
+        gap: 15px 22px;
+    }
+
+    .card-grid {
         grid-template-columns: repeat(2, 1fr);
     }
 }
 
-@media screen and (max-width: 600px) {
-    .discover-intro,
-    .history-content {
-        grid-template-columns: 1fr;
+@media (max-width: 550px) {
+    .intro {
+        padding: 60px 5px 45px;
     }
 
-    .discover-intro {
-        padding: 55px 7%;
-        gap: 30px;
+    .intro h1 {
+        font-size: 2.6rem;
     }
 
-    .discover-image img,
-    .history-content img {
-        height: 280px;
-    }
-
-    .characteristics-grid,
-    .varieties-grid {
-        grid-template-columns: 1fr;
-    }
-
-    .page-hero {
-        padding: 55px 7%;
-    }
-
-    .page-hero h1 {
-        font-size: 2.5rem;
-    }
-
-    .history-section,
-    .characteristics-section,
-    .varieties-section {
-        padding: 55px 6%;
-    }
-
-    .closing-section h2 {
+    section h2 {
         font-size: 2rem;
+    }
+
+    .card-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .card {
+        padding: 25px 22px;
+    }
+
+    .timeline {
+        padding-left: 25px;
+    }
+
+    .timeline li {
+        padding: 18px;
     }
 }
