@@ -1,0 +1,230 @@
+.page-hero {
+    background-color: #F7E9DF;
+    text-align: center;
+    padding: 75px 8%;
+}
+
+.page-hero h1 {
+    font-family: "Playfair Display", Georgia, serif;
+    color: #49352B;
+    font-size: clamp(2.5rem, 5vw, 3.8rem);
+    margin-bottom: 18px;
+}
+
+.page-hero p {
+    color: #514238;
+    max-width: 650px;
+    margin: 0 auto;
+}
+
+/* INTRODUCTION */
+
+.discover-intro {
+    max-width: 1150px;
+    margin: 0 auto;
+    padding: 75px 6%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 55px;
+}
+
+.discover-image img {
+    width: 100%;
+    height: 390px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+.discover-text h2 {
+    font-family: "Playfair Display", Georgia, serif;
+    color: #49352B;
+    font-size: 2.4rem;
+    margin-bottom: 20px;
+}
+
+.discover-text p {
+    color: #514238;
+    font-size: 0.95rem;
+    line-height: 1.7;
+    margin-bottom: 15px;
+}
+
+/* HISTORY */
+
+.history-section {
+    background-color: #F7E9DF;
+    padding: 75px 7%;
+}
+
+.history-content {
+    max-width: 1050px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 50px;
+}
+
+.history-text h3 {
+    font-family: "Playfair Display", Georgia, serif;
+    color: #49352B;
+    font-size: 1.5rem;
+    margin: 20px 0 10px;
+}
+
+.history-text p {
+    line-height: 1.7;
+    color: #514238;
+}
+
+.history-content img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+/* CHARACTERISTICS */
+
+.characteristics-section {
+    padding: 75px 7%;
+}
+
+.characteristics-grid {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.characteristics-grid .feature {
+    background-color: #F7E9DF;
+    padding: 25px 18px;
+    text-align: center;
+    border-radius: 5px;
+}
+
+.feature-icon {
+    display: block;
+    color: #8A6B55;
+    font-size: 2rem;
+    margin-bottom: 12px;
+}
+
+.feature h3 {
+    font-family: "Playfair Display", Georgia, serif;
+    color: #49352B;
+    font-size: 1.3rem;
+    margin-bottom: 10px;
+}
+
+/* COAT VARIETIES */
+
+.varieties-section {
+    background-color: #F7E9DF;
+    padding: 75px 7%;
+}
+
+.varieties-grid {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.varieties-grid .explore-card {
+    background-color: #FFFCF9;
+    overflow: hidden;
+    border-radius: 5px;
+}
+
+.varieties-grid .explore-card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+.varieties-grid .card-content {
+    padding: 25px;
+}
+
+.varieties-grid h3 {
+    color: #49352B;
+    font-family: "Playfair Display", Georgia, serif;
+    font-size: 1.5rem;
+    margin-bottom: 12px;
+}
+
+/* CLOSING */
+
+.closing-section {
+    padding: 75px 7%;
+    text-align: center;
+    background-color: #EAD0BE;
+}
+
+.closing-section h2 {
+    font-family: "Playfair Display", Georgia, serif;
+    color: #49352B;
+    font-size: 2.5rem;
+    margin-bottom: 15px;
+}
+
+.closing-section p {
+    margin-bottom: 25px;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media screen and (max-width: 850px) {
+    .characteristics-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .varieties-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media screen and (max-width: 600px) {
+    .discover-intro,
+    .history-content {
+        grid-template-columns: 1fr;
+    }
+
+    .discover-intro {
+        padding: 55px 7%;
+        gap: 30px;
+    }
+
+    .discover-image img,
+    .history-content img {
+        height: 280px;
+    }
+
+    .characteristics-grid,
+    .varieties-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .page-hero {
+        padding: 55px 7%;
+    }
+
+    .page-hero h1 {
+        font-size: 2.5rem;
+    }
+
+    .history-section,
+    .characteristics-section,
+    .varieties-section {
+        padding: 55px 6%;
+    }
+
+    .closing-section h2 {
+        font-size: 2rem;
+    }
+}
